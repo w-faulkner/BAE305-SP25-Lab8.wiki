@@ -26,9 +26,10 @@
 <p align="left"> 
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab8/blob/main/Screenshot%202025-04-02%20215518.png?raw=true" 
 alt= "MIT User Interface” 
+<p align="left"> 
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab8/blob/main/Screenshot%202025-04-02%20215830.png?raw=true”
 alt="MIT Blocks"> 
-<figcaption> <h6> Figure 1. A screenshot of some of the different objects that can be put into the user interface when designing an app on the designer page (top) and the different blocks that can be used to create block code (bottom)using the MIT App Inventor. </figcaption> 
+<figcaption> <h6> Figure 1. A screenshot of some of the different objects that can be put into the user<br\>interface when designing an app on the designer page (left) and the different<br\>blocks that can be used to create block code (right) using the MIT App Inventor. </figcaption> 
 </figure> 
 </p> 
 
@@ -62,7 +63,7 @@ alt= "Arduino IDE code”
 
 <figure> 
 <p align="left"> 
-<img src="https://github.com/w-faulkner/BAE305-SP25-Lab8/blob/main/MIT%20App.png"raw=true
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab8/blob/main/MIT%20App.png?raw=true
 alt= "Faulkner and Lanham designed app” 
 <figcaption> <h6> Figure 4. An image of the screen displayed when using our app. </figcaption> 
 </figure> 
@@ -70,13 +71,15 @@ alt= "Faulkner and Lanham designed app”
 
 <figure> 
 <p align="left"> 
-<img src="https://github.com/w-faulkner/BAE305-SP25-Lab8/blob/main/Screenshot%202025-04-02%20205614.png?raw=true" 
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab8/blob/main/Screenshot%202025-04-02%20205614.png?raw=true"
 alt= "Initialize blocks” 
+<p align="left"> 
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab8/blob/main/Screenshot%202025-04-02%20205724.png?raw=true”
 alt="Initialize button block"> 
+<p align="left"> 
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab8/blob/main/Screenshot%202025-04-02%20205744.png?raw=true”
 alt="logic block"> 
-<figcaption> <h6> Figure 5. A screenshot of the code that we used to receive input from our app and output those commands to our RC car </figcaption> 
+<figcaption> <h6> Figure 5. A screenshot of the code that we used to receive input from<br\>our app and output those commands to our RC car. </figcaption> 
 </figure> 
 </p> 
 
